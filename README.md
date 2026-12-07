@@ -7,6 +7,6 @@ I'm Steven Medina, a software developer from Colombia 🇨🇴
 
 - [LinkedIn](https://www.linkedin.com/in/stevenmedinadev/)
 
-### 🎧 Currently listening to
+### 🎧 Recently Played on Spotify
 
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=sweetook&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=false" alt="Spotify Now Playing" />
+![Spotify Recently Played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=YOUR_SPOTIFY_ID&theme=dark&count=5&now_playing=1&album=1&duration=1)
